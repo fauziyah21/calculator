@@ -1,0 +1,14 @@
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.AssemblyInfoInputs.cache
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.AssemblyInfo.cs
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.csproj.CoreCompileInputs.cache
+C:\Users\USER\fauzi\codez\bin\Debug\net8.0\codez.exe
+C:\Users\USER\fauzi\codez\bin\Debug\net8.0\codez.deps.json
+C:\Users\USER\fauzi\codez\bin\Debug\net8.0\codez.runtimeconfig.json
+C:\Users\USER\fauzi\codez\bin\Debug\net8.0\codez.dll
+C:\Users\USER\fauzi\codez\bin\Debug\net8.0\codez.pdb
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.dll
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\refint\codez.dll
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.pdb
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\codez.genruntimeconfig.cache
+C:\Users\USER\fauzi\codez\obj\Debug\net8.0\ref\codez.dll
